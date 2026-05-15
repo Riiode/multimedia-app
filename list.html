@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>Media</h1>
+    <p><a href="{% url 'media_upload' %}">Upload new</a></p>
+    <ul>
+      {% for f in files %}
+        <li><a href="{{ f.url }}">{{ f.name }}</a></li>
+      {% empty %}
+        <li>No media yet</li>
+      {% endfor %}
+    </ul>
+  </body>
+</html>
